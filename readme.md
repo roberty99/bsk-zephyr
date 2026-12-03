@@ -1,12 +1,15 @@
-BSK Zephyr — Home Assistant Integration
+# BSK Zephyr — Home Assistant Integration
+
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
+[![Validate](https://github.com/roberty99/bsk-zephyr/actions/workflows/validate.yml/badge.svg)](https://github.com/roberty99/bsk-zephyr/actions/workflows/validate.yml)
 
 A fully local Home Assistant integration for the BSK Zephyr inline ventilation fan.
 Controls power, speed, mode, humidity target, buzzer, and exposes all onboard sensors.
 
 No cloud. No dependencies. Fast local polling.
-BSK Zephy have enabled a Home Assistant friendly local Web UI via that Advnaced Configuration option in the BSK Connect app. 
+BSK Zephyr fans have a Home Assistant friendly local web UI, enabled via the Advanced Configuration option in the BSK Connect app. 
 Once your device is configured using this Advanced Configuration option a local web UI is enabled. 
-The below integartion will allow you to read sensors and interact with the device via Home Assistant. 
+This integration lets you read sensors and interact with the device via Home Assistant. 
 
 ⸻
 
@@ -48,8 +51,8 @@ The below integartion will allow you to read sensors and interact with the devic
 📦 Installation (HACS)
 
 Add this repo as a Custom Repository in HACS:
-	1.	Go to HACS → Integrations → … → Custom repositories
-	2.	Paste your GitHub URL
+	1.	Go to HACS → … (top right) → Custom repositories
+	2.	Paste https://github.com/roberty99/bsk-zephyr
 	3.	Category: Integration
 	4.	Install “BSK Zephyr”
 	5.	Restart Home Assistant

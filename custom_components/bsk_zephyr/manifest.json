@@ -1,11 +1,12 @@
 {
   "domain": "bsk_zephyr",
   "name": "BSK Zephyr",
-  "version": "1.0.0",
-  "documentation": "",
-  "requirements": [],
-  "codeowners": [],
+  "codeowners": ["@roberty99"],
   "config_flow": true,
+  "documentation": "https://github.com/roberty99/bsk-zephyr",
   "iot_class": "local_polling",
-  "loggers": ["custom_components.bsk_zephyr"]
+  "issue_tracker": "https://github.com/roberty99/bsk-zephyr/issues",
+  "loggers": ["custom_components.bsk_zephyr"],
+  "requirements": [],
+  "version": "1.2.0"
 }

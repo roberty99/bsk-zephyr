@@ -18,8 +18,19 @@ _STATUS_LABEL_RE = re.compile(
 )
 
 
+# Text fields that contain digits but are not numbers (e.g. model
+# "BSK-Zephyr-160MM-V2_4MB", version "3.2.5", IP "192.168.0.38").
+# Coercing these to numbers made Home Assistant 2026.12+ reject the device
+# ("Device registry field model must be a string").
+# "device_id" is deliberately not listed: entity unique IDs are built from
+# its numeric form, so changing it would orphan existing entities.
+TEXT_KEYS = {"model", "version", "ip", "ssid"}
+
+
 def _coerce_value(key: str, raw: str) -> Any:
     text = raw.strip()
+    if key in TEXT_KEYS:
+        return text
     num_match = re.search(r"-?\d+(\.\d+)?", text)
     if num_match:
         num = num_match.group(0)

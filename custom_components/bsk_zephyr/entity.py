@@ -20,7 +20,6 @@ class BskZephyrEntity(CoordinatorEntity):
             "identifiers": {(DOMAIN, data.get("device_id"))},
             "name": f"BSK Zephyr {data.get('device_id')}",
             "manufacturer": "BSK",
-            "model": data.get("model", "Zephyr"),
-            "sw_version": data.get("version"),
-            "connections": {("ip", data.get("ip"))},
+            "model": str(data.get("model", "Zephyr")),
+            "sw_version": str(data["version"]) if data.get("version") is not None else None,
         }
