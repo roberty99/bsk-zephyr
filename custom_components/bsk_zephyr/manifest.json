@@ -8,5 +8,5 @@
   "issue_tracker": "https://github.com/roberty99/bsk-zephyr/issues",
   "loggers": ["custom_components.bsk_zephyr"],
   "requirements": [],
-  "version": "1.2.1"
+  "version": "1.2.2"
 }
